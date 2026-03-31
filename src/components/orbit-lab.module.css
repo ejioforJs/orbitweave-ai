@@ -1,0 +1,433 @@
+.shell {
+  display: grid;
+  gap: 1.4rem;
+  padding: 1.5rem;
+  border-radius: 2rem;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(7, 17, 31, 0.08);
+  box-shadow: 0 28px 80px rgba(7, 17, 31, 0.08);
+}
+
+.compact {
+}
+
+.full {
+  padding: 1.75rem;
+}
+
+.heading {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.heading h2 {
+  margin: 0.35rem 0 0;
+  font-size: clamp(1.9rem, 3vw, 2.9rem);
+  line-height: 0.95;
+  text-transform: uppercase;
+  letter-spacing: -0.04em;
+}
+
+.heading p {
+  margin: 0;
+  max-width: 48rem;
+  color: rgba(7, 17, 31, 0.68);
+  line-height: 1.7;
+}
+
+.templates {
+  display: grid;
+  gap: 0.9rem;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+}
+
+.templateButton {
+  display: grid;
+  gap: 0.4rem;
+  padding: 1rem;
+  border-radius: 1.35rem;
+  border: 1px solid rgba(7, 17, 31, 0.1);
+  background: linear-gradient(145deg, rgba(11, 56, 242, 0.08), rgba(213, 255, 77, 0.14));
+  text-align: left;
+  cursor: pointer;
+  transition:
+    transform 150ms ease,
+    border-color 150ms ease,
+    box-shadow 150ms ease;
+}
+
+.templateButton span {
+  font-weight: 800;
+}
+
+.templateButton small {
+  color: rgba(7, 17, 31, 0.68);
+}
+
+.templateButton:hover {
+  transform: translateY(-4px);
+  border-color: rgba(11, 56, 242, 0.28);
+  box-shadow: 0 18px 45px rgba(11, 56, 242, 0.1);
+}
+
+.workspace {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+}
+
+.form {
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+  padding: 1.1rem;
+  border-radius: 1.5rem;
+  background: linear-gradient(160deg, rgba(7, 17, 31, 0.96), rgba(11, 56, 242, 0.94));
+  color: #f7fbff;
+}
+
+.formBlock,
+.formGrid {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.formGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.field {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.field span {
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.72rem;
+  color: rgba(247, 251, 255, 0.68);
+}
+
+.field input,
+.field textarea,
+.field select {
+  width: 100%;
+  padding: 0.95rem 1rem;
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(4, 10, 22, 0.38);
+  color: inherit;
+  resize: vertical;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: rgba(247, 251, 255, 0.46);
+}
+
+.field input:focus,
+.field textarea:focus,
+.field select:focus {
+  outline: 2px solid rgba(213, 255, 77, 0.35);
+  border-color: rgba(213, 255, 77, 0.45);
+}
+
+.formActions,
+.inlineActions,
+.savedActions,
+.topRow {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.formActions {
+  margin-top: 0.25rem;
+}
+
+.secondaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  padding: 0.8rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(7, 17, 31, 0.12);
+  background: rgba(255, 255, 255, 0.8);
+  color: var(--ink);
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    transform 150ms ease,
+    border-color 150ms ease,
+    box-shadow 150ms ease;
+}
+
+.secondaryButton:hover {
+  transform: translateY(-2px);
+  border-color: rgba(11, 56, 242, 0.25);
+  box-shadow: 0 14px 32px rgba(7, 17, 31, 0.08);
+}
+
+.output {
+  display: grid;
+  gap: 1rem;
+}
+
+.scoreCard,
+.storyCard,
+.detailCard,
+.metricCard,
+.emptyState,
+.timelineCard,
+.savedSection {
+  padding: 1.15rem;
+  border-radius: 1.45rem;
+  border: 1px solid rgba(7, 17, 31, 0.08);
+  background: rgba(250, 252, 255, 0.92);
+}
+
+.topRow {
+  align-items: stretch;
+}
+
+.topRow > * {
+  flex: 1 1 18rem;
+}
+
+.scoreCard {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.scoreCard span,
+.cardLabel {
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.72rem;
+  color: rgba(7, 17, 31, 0.52);
+}
+
+.scoreCard strong {
+  font-size: clamp(3rem, 9vw, 4.8rem);
+  line-height: 0.9;
+  color: #0b38f2;
+}
+
+.scoreCard p,
+.storyCard p,
+.detailCard p,
+.metricCard p,
+.timelineItem p,
+.emptyState p,
+.detailCard small,
+.feedback,
+.savedCard p,
+.savedCard small {
+  margin: 0;
+  color: rgba(7, 17, 31, 0.72);
+  line-height: 1.65;
+}
+
+.storyCard {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.storyHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.storyHeader small {
+  color: rgba(7, 17, 31, 0.54);
+}
+
+.storyCard h3,
+.emptyState h3,
+.savedHeader h3 {
+  margin: 0.35rem 0 0;
+  font-size: clamp(1.35rem, 2.8vw, 1.9rem);
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.storyCard h4 {
+  margin: 0;
+  font-size: 1.2rem;
+  line-height: 1.3;
+}
+
+.feedback {
+  color: #0b38f2;
+}
+
+.metricsGrid,
+.duo,
+.savedGrid {
+  display: grid;
+  gap: 1rem;
+}
+
+.metricsGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.metricCard {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.metricCard span {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.72rem;
+  color: rgba(7, 17, 31, 0.52);
+}
+
+.metricCard strong {
+  font-size: 2.2rem;
+  line-height: 1;
+}
+
+.duo {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.detailCard ul {
+  margin: 0.8rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.detailCard li {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.detailCard strong,
+.timelineHeader strong,
+.savedCard strong {
+  font-size: 0.98rem;
+}
+
+.rowLabel,
+.timelineHeader,
+.savedHeader,
+.savedCard {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  align-items: flex-start;
+}
+
+.rowLabel small,
+.timelineHeader small,
+.savedHeader small {
+  color: rgba(7, 17, 31, 0.52);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.7rem;
+}
+
+.timelineCard {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.timeline {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.timelineItem {
+  display: grid;
+  gap: 0.45rem;
+  padding: 1rem;
+  border-radius: 1.2rem;
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(7, 17, 31, 0.08);
+}
+
+.timelineItem small {
+  color: rgba(7, 17, 31, 0.58);
+  line-height: 1.55;
+}
+
+.emptyState {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.savedSection {
+  display: grid;
+  gap: 1rem;
+}
+
+.savedGrid {
+  grid-template-columns: 1fr;
+}
+
+.savedCard {
+  padding: 1rem;
+  border-radius: 1.2rem;
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(7, 17, 31, 0.08);
+}
+
+.savedCard > div {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.error {
+  margin: 0;
+  color: #ffb4b4;
+}
+
+@media (max-width: 1080px) {
+  .workspace,
+  .duo,
+  .metricsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .storyHeader,
+  .savedHeader,
+  .savedCard {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 640px) {
+  .shell {
+    padding: 1rem;
+    border-radius: 1.5rem;
+  }
+
+  .form,
+  .scoreCard,
+  .storyCard,
+  .detailCard,
+  .metricCard,
+  .timelineCard,
+  .savedSection,
+  .emptyState {
+    padding: 1rem;
+  }
+
+  .secondaryButton,
+  .formActions :global(.solidButton) {
+    width: 100%;
+  }
+}

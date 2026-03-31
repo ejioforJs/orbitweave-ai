@@ -1,0 +1,428 @@
+.page {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.hero,
+.section,
+.tracksSection,
+.testimonialSection,
+.founderSection,
+.cta {
+  border-radius: 2rem;
+  border: 1px solid rgba(7, 17, 31, 0.08);
+  background: rgba(255, 255, 255, 0.76);
+  box-shadow: 0 26px 80px rgba(7, 17, 31, 0.08);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.03fr) minmax(0, 0.97fr);
+  gap: 1.2rem;
+  padding: 1.35rem;
+  background:
+    linear-gradient(145deg, rgba(7, 17, 31, 0.96), rgba(11, 56, 242, 0.92));
+  color: #f5f9ff;
+}
+
+.heroCopy {
+  display: grid;
+  align-content: start;
+  gap: 1.3rem;
+  padding: 0.6rem;
+}
+
+.heroCopy h1,
+.sectionIntro h2,
+.founderCopy h2,
+.cta h2 {
+  margin: 0;
+  font-family:
+    "Franklin Gothic Medium",
+    "Avenir Next Condensed",
+    sans-serif;
+  font-size: clamp(3.2rem, 7vw, 6rem);
+  line-height: 0.9;
+  letter-spacing: -0.05em;
+  text-transform: uppercase;
+}
+
+.sectionIntro h2,
+.founderCopy h2,
+.cta h2 {
+  color: var(--ink);
+  font-size: clamp(2.05rem, 4vw, 3.6rem);
+}
+
+.heroCopy p:not(.eyebrow),
+.sectionIntro p,
+.founderCopy p,
+.cta p {
+  margin: 0;
+  max-width: 42rem;
+  color: rgba(245, 249, 255, 0.78);
+  line-height: 1.7;
+}
+
+.sectionIntro p,
+.founderCopy p,
+.cta p {
+  color: rgba(7, 17, 31, 0.72);
+}
+
+.heroActions {
+  display: flex;
+  gap: 0.9rem;
+  flex-wrap: wrap;
+}
+
+.metricGrid {
+  display: grid;
+  gap: 0.8rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.metricGrid article {
+  display: grid;
+  gap: 0.3rem;
+  padding: 1rem;
+  border-radius: 1.3rem;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.metricGrid strong {
+  font-size: 1.55rem;
+}
+
+.metricGrid span {
+  color: rgba(245, 249, 255, 0.72);
+}
+
+.heroBoard {
+  display: grid;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 1.6rem;
+  background: linear-gradient(180deg, rgba(247, 251, 255, 0.96), rgba(232, 255, 184, 0.92));
+  color: var(--ink);
+}
+
+.boardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.74rem;
+  color: rgba(7, 17, 31, 0.56);
+}
+
+.boardBadge {
+  color: var(--blue);
+}
+
+.orbitRows {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.orbitRows > div {
+  display: grid;
+  grid-template-columns: 2.2rem minmax(0, 1fr) 8rem;
+  gap: 0.8rem;
+  align-items: center;
+}
+
+.orbitRows span {
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.barTrack {
+  height: 0.9rem;
+  border-radius: 999px;
+  background: rgba(7, 17, 31, 0.08);
+  overflow: hidden;
+}
+
+.barTrack i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--blue), var(--lime));
+}
+
+.orbitRows small {
+  color: rgba(7, 17, 31, 0.62);
+}
+
+.boardCallout {
+  display: grid;
+  gap: 0.35rem;
+  padding: 1rem;
+  border-radius: 1.2rem;
+  background: rgba(7, 17, 31, 0.06);
+}
+
+.calloutLabel {
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.72rem;
+  color: rgba(7, 17, 31, 0.52);
+}
+
+.boardCallout strong,
+.card h3,
+.trackCard h3,
+.loopCard h3,
+.testimonialCard strong {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.boardCallout p,
+.card p,
+.trackCard p,
+.loopCard p,
+.testimonialCard p,
+.testimonialCard span {
+  margin: 0;
+  color: rgba(7, 17, 31, 0.72);
+  line-height: 1.65;
+}
+
+.ribbon {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  padding: 0 0.2rem;
+}
+
+.ribbon span {
+  display: inline-flex;
+  padding: 0.7rem 1rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.76);
+  border: 1px solid rgba(7, 17, 31, 0.08);
+  color: rgba(7, 17, 31, 0.68);
+}
+
+.section,
+.tracksSection,
+.testimonialSection,
+.founderSection {
+  display: grid;
+  gap: 1.25rem;
+  padding: 1.35rem;
+}
+
+.sectionIntro {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.cardGrid,
+.trackGrid,
+.loopGrid,
+.testimonialGrid {
+  display: grid;
+  gap: 1rem;
+}
+
+.cardGrid,
+.trackGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.card,
+.trackCard,
+.loopCard,
+.testimonialCard {
+  display: grid;
+  gap: 0.55rem;
+  padding: 1.15rem;
+  border-radius: 1.4rem;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(7, 17, 31, 0.08);
+}
+
+.cardIndex {
+  display: inline-flex;
+  width: fit-content;
+  padding: 0.3rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(11, 56, 242, 0.08);
+  color: var(--blue);
+  font-weight: 800;
+}
+
+.loopPanel {
+  display: grid;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 1.5rem;
+  background: linear-gradient(145deg, rgba(11, 56, 242, 0.06), rgba(213, 255, 77, 0.18));
+  border: 1px solid rgba(7, 17, 31, 0.08);
+}
+
+.loopGrid,
+.testimonialGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.labSection {
+  padding: 0.25rem 0;
+}
+
+.founderSection {
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  align-items: center;
+  gap: 1.25rem;
+  background:
+    linear-gradient(135deg, rgba(7, 17, 31, 0.98), rgba(11, 56, 242, 0.92) 62%, rgba(255, 106, 61, 0.84));
+  color: #f7fbff;
+}
+
+.founderVisual {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.founderImageFrame {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+  border-radius: 1.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background:
+    radial-gradient(circle at 18% 16%, rgba(213, 255, 77, 0.26), transparent 36%),
+    radial-gradient(circle at 84% 20%, rgba(255, 106, 61, 0.32), transparent 28%),
+    rgba(255, 255, 255, 0.08);
+  box-shadow: 0 24px 65px rgba(7, 17, 31, 0.28);
+}
+
+.founderImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.founderBadge {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.8rem 1rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.72rem;
+}
+
+.founderBadge strong {
+  font-size: 0.92rem;
+}
+
+.founderCopy {
+  display: grid;
+  gap: 1rem;
+}
+
+.founderCopy h2 {
+  color: #f7fbff;
+}
+
+.founderCopy p {
+  max-width: 42rem;
+  color: rgba(247, 251, 255, 0.8);
+}
+
+.founderMeta {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.7rem 0.95rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.founderMeta strong,
+.founderMeta span {
+  margin: 0;
+}
+
+.founderMeta span {
+  color: rgba(247, 251, 255, 0.76);
+}
+
+.founderTags {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.founderTags span {
+  display: inline-flex;
+  padding: 0.7rem 0.95rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #f7fbff;
+}
+
+.cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.35rem;
+}
+
+.cta div {
+  display: grid;
+  gap: 0.7rem;
+  max-width: 44rem;
+}
+
+@media (max-width: 1040px) {
+  .hero,
+  .founderSection,
+  .cta,
+  .cardGrid,
+  .trackGrid,
+  .loopGrid,
+  .testimonialGrid {
+    grid-template-columns: 1fr;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .metricGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero,
+  .section,
+  .tracksSection,
+  .testimonialSection,
+  .founderSection,
+  .cta {
+    padding: 1rem;
+    border-radius: 1.5rem;
+  }
+
+  .heroCopy h1 {
+    font-size: clamp(2.8rem, 15vw, 4.2rem);
+  }
+
+  .orbitRows div {
+    grid-template-columns: 1fr;
+  }
+}

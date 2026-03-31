@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="orbitweave-core" x1="24" y1="20" x2="96" y2="98" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B38F2" />
+      <stop offset="0.6" stop-color="#4F79FF" />
+      <stop offset="1" stop-color="#D5FF4D" />
+    </linearGradient>
+    <linearGradient id="orbitweave-ring" x1="18" y1="28" x2="101" y2="91" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#D5FF4D" />
+      <stop offset="0.48" stop-color="#5FB6FF" />
+      <stop offset="1" stop-color="#FF6A3D" />
+    </linearGradient>
+    <radialGradient id="orbitweave-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(60 60) rotate(90) scale(46)">
+      <stop offset="0" stop-color="#1C56FF" stop-opacity="0.22" />
+      <stop offset="1" stop-color="#1C56FF" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect x="8" y="8" width="104" height="104" rx="30" fill="#07111F" />
+  <rect x="8" y="8" width="104" height="104" rx="30" fill="url(#orbitweave-glow)" />
+  <path
+    d="M24 90C31.6 98 43.2 103 60 103C82.5 103 100 90.5 100 74.5C100 61.8 89 51.8 72.6 49.2"
+    stroke="url(#orbitweave-ring)"
+    stroke-width="4.5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M26 35.5C33.2 24 46 17 60.5 17C77.6 17 92.4 26.9 98 41.2"
+    stroke="url(#orbitweave-ring)"
+    stroke-width="4.5"
+    stroke-linecap="round"
+  />
+  <ellipse
+    cx="60"
+    cy="60"
+    rx="32"
+    ry="17"
+    transform="rotate(-18 60 60)"
+    stroke="url(#orbitweave-ring)"
+    stroke-width="4"
+  />
+  <ellipse
+    cx="60"
+    cy="60"
+    rx="19"
+    ry="36"
+    transform="rotate(24 60 60)"
+    stroke="#5FA8FF"
+    stroke-opacity="0.92"
+    stroke-width="3.5"
+  />
+  <circle cx="60" cy="60" r="18" fill="url(#orbitweave-core)" />
+  <path
+    d="M49 67.5L60.2 46.2L70.8 67.5"
+    stroke="#FBFDFF"
+    stroke-width="4.4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M53.8 58.6H66.2"
+    stroke="#FBFDFF"
+    stroke-width="4.4"
+    stroke-linecap="round"
+  />
+  <circle cx="86" cy="48" r="5.2" fill="#D5FF4D" />
+  <circle cx="34" cy="76" r="4.2" fill="#FF6A3D" />
+  <circle cx="44" cy="29" r="3.8" fill="#8AB3FF" />
+</svg>

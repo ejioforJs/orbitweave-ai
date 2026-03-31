@@ -1,0 +1,96 @@
+.page {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.intro,
+.artifactSection {
+  display: grid;
+  gap: 1.2rem;
+  padding: 1.4rem;
+  border-radius: 2rem;
+  background: rgba(255, 255, 255, 0.76);
+  border: 1px solid rgba(7, 17, 31, 0.08);
+  box-shadow: 0 26px 80px rgba(7, 17, 31, 0.08);
+}
+
+.copy {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 50rem;
+}
+
+.copy h1,
+.copy h2 {
+  margin: 0;
+  font-family:
+    "Franklin Gothic Medium",
+    "Avenir Next Condensed",
+    sans-serif;
+  line-height: 0.92;
+  letter-spacing: -0.05em;
+  text-transform: uppercase;
+}
+
+.copy h1 {
+  font-size: clamp(3rem, 7vw, 5rem);
+}
+
+.copy h2 {
+  font-size: clamp(2rem, 4vw, 3.4rem);
+}
+
+.copy p:not(.eyebrow) {
+  margin: 0;
+  color: rgba(7, 17, 31, 0.72);
+  line-height: 1.7;
+}
+
+.templateList,
+.artifactGrid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.templateList article,
+.artifactCard {
+  display: grid;
+  gap: 0.5rem;
+  padding: 1rem;
+  border-radius: 1.35rem;
+  background: rgba(255, 255, 255, 0.74);
+  border: 1px solid rgba(7, 17, 31, 0.08);
+}
+
+.templateList span,
+.artifactCard h3 {
+  margin: 0;
+  font-weight: 800;
+}
+
+.templateList p,
+.artifactCard p {
+  margin: 0;
+  color: rgba(7, 17, 31, 0.72);
+  line-height: 1.65;
+}
+
+@media (max-width: 980px) {
+  .templateList,
+  .artifactGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .intro,
+  .artifactSection {
+    padding: 1rem;
+    border-radius: 1.5rem;
+  }
+
+  .copy h1 {
+    font-size: clamp(2.6rem, 13vw, 3.8rem);
+  }
+}
